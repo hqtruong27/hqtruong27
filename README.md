@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>It Is From Books That Wise People Derive Consolation In The Troubles Of Life. - <strong>Victor Hugo ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Creativity is the key to success in the future, and primary education is where teachers can bring creativity in children at that level. - <strong>Abdul Kalam ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
