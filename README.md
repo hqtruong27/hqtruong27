@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Creativity is the key to success in the future, and primary education is where teachers can bring creativity in children at that level. - <strong>Abdul Kalam ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>A Person Who Never Made A Mistake Never Tried Anything New. - <strong>Albert Einstein ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
