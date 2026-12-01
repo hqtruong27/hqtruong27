@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>A Person Who Never Made A Mistake Never Tried Anything New. - <strong>Albert Einstein ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Adversity always presents opportunities for introspection. - <strong>Abdul Kalam ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
