@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Nothing Says Holidays, Like A Cheese Log. - <strong>Ellen DeGeneres ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>A Person Who Won'T Read Has No Advantage Over One Who Can'T Read. - <strong>Mark Twain ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
