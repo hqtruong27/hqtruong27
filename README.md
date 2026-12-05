@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>A Person Who Won'T Read Has No Advantage Over One Who Can'T Read. - <strong>Mark Twain ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>You Are Never Too Old To Set Another Goal Or To Dream A New Dream. - <strong>C. S. Lewis ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
