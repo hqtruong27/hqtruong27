@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>There Is No Substitute For Hard Work. - <strong>Thomas A. Edison ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>There Is No More Lovely, Friendly And Charming Relationship, Communion Or Company Than A Good Marriage. - <strong>Martin Luther ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
