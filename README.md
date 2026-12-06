@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>There Is No More Lovely, Friendly And Charming Relationship, Communion Or Company Than A Good Marriage. - <strong>Martin Luther ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>There Are No Facts, Only Interpretations. - <strong>Friedrich Nietzsche ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
