@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>If you look at the world the same way when you're 50 that you did when you were 20, then you wasted 30 years. - <strong>Muhammad Ali ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Inside you there's an artist you don't know about. - <strong>Rumi ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
