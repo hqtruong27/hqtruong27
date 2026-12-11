@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>There Is More Treasure In Books Than In All The Pirate'S Loot On Treasure Island. - <strong>Walt Disney ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Indigestion Is Charged By God With Enforcing Morality On The Stomach. - <strong>Victor Hugo ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
