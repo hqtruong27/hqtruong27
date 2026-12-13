@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Who Could Refrain That Had A Heart To Love And In That Heart Courage To Make Love Known? - <strong>William Shakespeare ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>There Are No Moral Phenomena At All, But Only A Moral Interpretation Of Phenomena. - <strong>Friedrich Nietzsche ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
