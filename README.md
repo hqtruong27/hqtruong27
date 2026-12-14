@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>There Are No Moral Phenomena At All, But Only A Moral Interpretation Of Phenomena. - <strong>Friedrich Nietzsche ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Heart is a sea, language is the shore. Whatever is in a sea hits the shore. - <strong>Rumi ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
