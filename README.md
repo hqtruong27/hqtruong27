@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Heart is a sea, language is the shore. Whatever is in a sea hits the shore. - <strong>Rumi ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>I Paint Self-Portraits Because I Am So Often Alone, Because I Am The Person I Know Best. - <strong>Frida Kahlo ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
