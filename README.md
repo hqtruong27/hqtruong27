@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>I Paint Self-Portraits Because I Am So Often Alone, Because I Am The Person I Know Best. - <strong>Frida Kahlo ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Shine like the whole universe is yours. - <strong>Rumi ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
