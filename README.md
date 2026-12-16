@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Shine like the whole universe is yours. - <strong>Rumi ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>He That Displays Too Often His Wife And His Wallet Is In Danger Of Having Both Of Them Borrowed. - <strong>Benjamin Franklin ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
