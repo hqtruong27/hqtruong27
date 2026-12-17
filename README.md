@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>A Question That Sometimes Drives Me Hazy: Am I Or Are The Others Crazy? - <strong>Albert Einstein ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Let'S Pray That The Human Race Never Escapes From Earth To Spread Its Iniquity Elsewhere. - <strong>C. S. Lewis ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
