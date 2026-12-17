@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>He That Displays Too Often His Wife And His Wallet Is In Danger Of Having Both Of Them Borrowed. - <strong>Benjamin Franklin ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>A Question That Sometimes Drives Me Hazy: Am I Or Are The Others Crazy? - <strong>Albert Einstein ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
