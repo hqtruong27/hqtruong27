@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Let'S Pray That The Human Race Never Escapes From Earth To Spread Its Iniquity Elsewhere. - <strong>C. S. Lewis ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>All My Life Through, The New Sights Of Nature Made Me Rejoice Like A Child. - <strong>Marie Curie ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
