@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Words, Without Power, Is Mere Philosophy. - <strong>Muhammad Iqbal ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Dream, Dream Dream Dreams transform into thoughts And thoughts result in action. - <strong>Abdul Kalam ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
