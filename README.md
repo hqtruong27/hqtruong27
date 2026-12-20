@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Avoid Popularity If You Would Have Peace. - <strong>Abraham Lincoln ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>All is known in the sacredness of silence. - <strong>Rumi ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
