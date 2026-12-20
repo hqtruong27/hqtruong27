@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>In the big leagues everyone has ability. It always comes down to mind games. Who ever is more mentally strong-wins. - <strong>Muhammad Ali ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Avoid Popularity If You Would Have Peace. - <strong>Abraham Lincoln ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
