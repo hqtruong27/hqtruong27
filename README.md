@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Nothing In Life Is To Be Feared, It Is Only To Be Understood. Now Is The Time To Understand More, So That We May Fear Less. - <strong>Marie Curie ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>I Wish People Would Love Everybody Else The Way They Love Me. It Would Be A Better World. - <strong>Muhammad Ali ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
