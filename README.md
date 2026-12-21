@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>All is known in the sacredness of silence. - <strong>Rumi ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Nothing In Life Is To Be Feared, It Is Only To Be Understood. Now Is The Time To Understand More, So That We May Fear Less. - <strong>Marie Curie ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
