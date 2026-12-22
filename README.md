@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>I Think It'S Nice For Women To Try To Be Sexy For Their Man. - <strong>Salma Hayek ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Pride in the case of a rich man is bad, but pride in the case of a poor man is worse. - <strong>Abu Bakr (R.A) ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
