@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>I Wish People Would Love Everybody Else The Way They Love Me. It Would Be A Better World. - <strong>Muhammad Ali ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>I Think It'S Nice For Women To Try To Be Sexy For Their Man. - <strong>Salma Hayek ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
