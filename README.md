@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>History Is More Or Less Bunk. - <strong>Henry Ford ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>If A Free Society Cannot Help The Many Who Are Poor, It Cannot Save The Few Who Are Rich. - <strong>John F. Kennedy ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
