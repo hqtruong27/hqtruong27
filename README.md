@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Pride in the case of a rich man is bad, but pride in the case of a poor man is worse. - <strong>Abu Bakr (R.A) ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>History Is More Or Less Bunk. - <strong>Henry Ford ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
