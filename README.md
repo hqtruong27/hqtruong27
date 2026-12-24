@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>If A Free Society Cannot Help The Many Who Are Poor, It Cannot Save The Few Who Are Rich. - <strong>John F. Kennedy ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Too Many Have Dispensed With Generosity In Order To Practice Charity. - <strong>Albert Camus ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
