@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>All Truth Is Simple... Is That Not Doubly A Lie? - <strong>Friedrich Nietzsche ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>What is politics? Political system is equal to development politics plus political politics. - <strong>Abdul Kalam ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
