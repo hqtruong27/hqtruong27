@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>What is politics? Political system is equal to development politics plus political politics. - <strong>Abdul Kalam ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Technological Progress Is Like An Axe In The Hands Of A Pathological Criminal. - <strong>Albert Einstein ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
