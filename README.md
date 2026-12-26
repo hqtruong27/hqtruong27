@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>In All Things Of Nature There Is Something Of The Marvelous. - <strong>Aristotle ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>In this world, fear has no place. Only strength respects strength. - <strong>Abdul Kalam ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
