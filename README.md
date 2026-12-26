@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Technological Progress Is Like An Axe In The Hands Of A Pathological Criminal. - <strong>Albert Einstein ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>In All Things Of Nature There Is Something Of The Marvelous. - <strong>Aristotle ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
