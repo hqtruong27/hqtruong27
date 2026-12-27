@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>In this world, fear has no place. Only strength respects strength. - <strong>Abdul Kalam ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Time Stays Long Enough For Anyone Who Will Use It. - <strong>Leonardo Da Vinci ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
