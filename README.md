@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Thunder Is Good, Thunder Is Impressive; But It Is Lightning That Does The Work. - <strong>Mark Twain ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>A calamity does not descend except due to a sin and it is not lifted except with repentance. - <strong>Ali ibn Abi Talib (R.A) ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
