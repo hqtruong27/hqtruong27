@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>A calamity does not descend except due to a sin and it is not lifted except with repentance. - <strong>Ali ibn Abi Talib (R.A) ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>The Best Way To Find Out If You Can Trust Somebody Is To Trust Them. - <strong>Ernest Hemingway ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
