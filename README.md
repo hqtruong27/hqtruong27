@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>The Best Way To Find Out If You Can Trust Somebody Is To Trust Them. - <strong>Ernest Hemingway ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Seek the wisdom that will untie your knot. Seek the path that demands your whole being. - <strong>Rumi ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
