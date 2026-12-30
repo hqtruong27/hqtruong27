@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Seek the wisdom that will untie your knot. Seek the path that demands your whole being. - <strong>Rumi ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Don't engage your heart in grief over the past or you wont be ready for what is coming. - <strong>Ali ibn Abi Talib (R.A) ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
