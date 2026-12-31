@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Don't engage your heart in grief over the past or you wont be ready for what is coming. - <strong>Ali ibn Abi Talib (R.A) ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>When wisdom reaches the acme of perfection, it will suppress the vicious instincts and injurious desires. - <strong>Ali ibn Abi Talib (R.A) ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
