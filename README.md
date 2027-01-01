@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>I have been a seeker and I still am, but I stopped asking the books and the stars. I started listening to the teaching of my Soul. - <strong>Rumi ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Without knowledge action is useless and knowledge without action is futile. - <strong>Abu Bakr (R.A) ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
