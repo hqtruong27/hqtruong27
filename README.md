@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>Without knowledge action is useless and knowledge without action is futile. - <strong>Abu Bakr (R.A) ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Positive Thinking Will Let You Do Everything Better Than Negative Thinking Will. - <strong>Zig Ziglar ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
