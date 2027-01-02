@@ -22,7 +22,7 @@
 </p>
 
 <blockquote>
-  <p><em>We are born of love. Love is our mother. - <strong>Rumi ㅤㅤㅤㅤㅤ</strong></em></p>
+  <p><em>Wealth tends to create enemies, whereas knowledge tends to warm hearts. - <strong>Ali ibn Abi Talib (R.A) ㅤㅤㅤㅤㅤ</strong></em></p>
 </blockquote>
 
 <p align="left">
